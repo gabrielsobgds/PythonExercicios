@@ -1,3 +1,7 @@
-metro = float(input('Digite um valor em metros para converter em centimetros: '))
-conversor = metro * 100
-print(f'{metro} metro equivale a {conversor:.2f} centimetros')
+metros = float(input('Digite um valor em metros: '))
+print("km:", metros / 1000)
+print("hm:", metros / 100)
+print("dam:", metros / 10)
+print("dm:", metros * 10)
+print("cm:", metros * 100)
+print("mm:", metros * 1000)

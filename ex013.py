@@ -1,3 +1,3 @@
-salario = float(input('Digite seu salário: R$'))
+salario = float(input('Qual é o salário do funcionário? R$'))
 aumento = salario + (salario * 0.15)
-print(f'Parabens ganhou 15% de aumento salário atual R${aumento:.2f}')
+print(f'Um funcionário que ganhava R${salario:.2f}, com 15% de aumento, passa a receber R${aumento:.2f}')

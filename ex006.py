@@ -1,4 +1,4 @@
-n1 = float(input('Digite 1° número: '))
+n1 = int(input('Digite 1° número: '))
 dobro = n1 * 2
 triplo = n1 * 3
 raiz_quadrada = n1 ** (1/2)
