@@ -1,0 +1,16 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Ficheiros compilados e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações locais do PyCharm / IDE
+.idea/
+
+# Ficheiros do sistema operacional
+.DS_Store
+Thumbs.db
