@@ -1,5 +1,5 @@
 texto = "Python3"
-numero_decimal = 5.0
+numero_decimal = 10.0
 
 # --- Métodos de string (str) ---
 print(texto.isalnum())  # True se tiver apenas letras e/ou números (sem espaços ou símbolos)
