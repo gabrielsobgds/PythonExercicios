@@ -1,5 +1,5 @@
-from math import hypot, c
-cateto_oposto = float(input('Digite o cateto oposto: '))
-cateto_adjacente = float(input('Digite o cateto adjacente: '))
+from math import hypot
+cateto_oposto = float(input('Comprimento do cateto oposto: '))
+cateto_adjacente = float(input('Comprimento do cateto adjacente: '))
 hipotenusa = hypot(cateto_oposto, cateto_adjacente)
-print(f'Hipotenusa: {hipotenusa}')
+print(f'A hipotenusa vai medir: {hipotenusa:.2f}')
